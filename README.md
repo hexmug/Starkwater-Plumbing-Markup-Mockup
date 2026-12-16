@@ -4,10 +4,10 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Get started
 
-Copy the repository using git:
+Copy the source from the master branch using git:
 
 ```bash
-git clone https://github.com/hexmug/Starkwater-Plumbing-Markup-Mockup
+git clone -b master https://github.com/hexmug/Starkwater-Plumbing-Markup-Mockup.git
 cd Starkwater-Plumbing-Markup-Mockup
 ```
 
