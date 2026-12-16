@@ -1,0 +1,122 @@
+$accent: #FF5706;
+
+h1{font-size: 5.8vw;}
+p{font-size: 1.6vw;}
+
+main{
+  .first{
+    background-position: center;
+    background-image: url(https://static.wixstatic.com/media/c837a6_932a498ccc734e729eb671a0e7b825ae~mv2.png/v1/fill/w_1139,h_874,fp_0.66_0.63,q_90,usm_0.66_1.00_0.01,enc_auto/c837a6_932a498ccc734e729eb671a0e7b825ae~mv2.png);
+    background-size: cover;
+    height: 40vw;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2vw;
+
+    *{text-align: center;}
+    h1{margin-top: 5vw;}
+  }
+
+  .second{
+    background-color: #FDF7F5;
+    padding: 6vw;
+    display: flex;
+    justify-content: center;
+
+    form{
+      background-color: $accent;
+      padding: 4vw 2vw;
+      border-radius: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2vw;
+      
+      *{
+        font-weight: normal;
+        font-family: "Benzin";
+        font-size: 1.9vw;
+      }
+
+      label{
+        display: flex;
+        flex-direction: column;
+
+        input, select{
+          background-color: transparent;
+          border: none;
+          border-bottom: 1px solid;
+          padding: 1vw 2vw;
+          width: 23vw;
+        }
+
+        select{
+          width: 48vw;
+        }
+      }
+
+      .row{
+        display: flex;
+        gap: 2vw;
+
+        .column{
+          display: flex;
+          flex-direction: column;
+          gap: 2vw;
+        }
+      }
+
+      button{
+        background-color: black;
+        color: $accent;
+        border: none;
+        padding: 1vw 2vw;
+        border-radius: 30px;
+        width: 100%;
+        transition: 0.5s ease;
+
+        &:hover{
+          background-color: $accent;
+          cursor: pointer;
+          color: black;
+        }
+      }
+    }
+  }
+}
+
+@media(max-width: 1024px){
+  main{
+    .first{
+      height: 30vw;
+      *{display: none;}
+    }
+    
+    .second{
+      form{
+        width: 100%;
+        *{font-size: 2.2vw;}
+        padding: 5vw;
+
+        label{
+          input{
+            width: 37vw;
+          }
+
+          select{
+            width: 77vw;
+          }
+        }
+
+        button{
+          margin-top: 2vw;
+          padding: 3vw;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+<main>
+  <section class="first">
+    <div class="left">
+      <h1>Skill That<br>Flows Through Generations</h1>
+      <p>Enduring plumbing solutions built on a foundation<br>of trust and quality workmanship.</p>
+      <button>REQUEST SERVICE</button>
+    </div>
+    <img src="https://static.wixstatic.com/media/c837a6_700be14e8a3b4cf8b656b1687ea44ff1~mv2.png/v1/crop/x_0,y_188,w_1792,h_1757/fill/w_633,h_618,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/Wix%20Style%20-%20Photoshoot%20Collection%20-%209%20images_Wix%20Style%20-%20Photoshoot%20Collection%20-%209%20images_.png" alt="">
+  </section>
+
+  <section class="second">
+    <h1>Our Plumbing Expertise</h1>
+    <p id="subTitle">From urgent leaks to planned installations, our certified expertise covers all your plumbing needs with precision and care.</p>
+
+    <div class="card-container">
+      @for(card of cards; track card){
+        <div class="card">
+          <h2>{{ card.title }}</h2>
+          <div class="bottom">
+            <p>{{ card.description }}</p>
+            <button routerLink="/contact">BOOK NOW</button>
+          </div>
+        </div>     
+      }
+    </div>
+  </section>
+
+  <section class="third">
+    <h1>A Legacy Of Lasting Repairs</h1>
+    <article>
+      <img src="https://static.wixstatic.com/media/c837a6_0911ba156e9d42dea6a313e15a5e8718~mv2.jpg/v1/fill/w_520,h_391,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/eb4dcbb9-104f-4c90-8f1e-28929eeb4553.jpg" alt="">
+      <div class="info">
+        <p>Starkwater Plumbing is more than a business; it's a family tradition. For over 40 years, we've provided our community with dependable plumbing services, ensuring every pipe, faucet, and drain works flawlessly.</p>
+        <ul>
+          <li routerLink="/about">Read More</li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="fourth">
+    <h1>Trusted In Homes Across The Community</h1>
+    <div class="tribute-container">
+      @for(trib of tribunals; track trib){
+        <div class="tribute">
+          <p>{{ trib.message }}</p>
+          <h3>{{ trib.author }}</h3>
+        </div>     
+      }
+    </div>
+    <button>GET A QUOTE</button>
+    <div class="div" style="margin-top: 4vw;"></div>
+    <div class="line">
+      <h3>EST. 1978 — FAMILY OWNED & OPERATED&emsp;SAN FRANCISCO, CA</h3>
+    </div>
+  </section>
+</main>

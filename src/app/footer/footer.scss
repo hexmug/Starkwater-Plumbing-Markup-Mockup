@@ -1,0 +1,106 @@
+footer{
+  background-color: black;
+  color: white;
+
+  .top{
+    padding: 6vw 4vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    h1{font-size: 12vw;}
+
+    .info{
+      display: flex;
+      justify-content: space-between;
+      width: 83vw;
+      
+      img{
+        width: 20vw;
+        height: 6vw;
+        cursor: pointer;
+      }
+      
+      .column{
+        display: flex;
+        flex-direction: column;
+        gap: 1vw;
+        
+        h3{
+          font-size: 1.5vw;
+          font-family: "Benzin";
+          letter-spacing: 0.5vw;
+        }
+
+        p{font-size: 1.5vw;}
+      }
+    }
+  }
+
+  hr{border-top: 1px solid white;}
+
+  .bottom{
+    padding: 2vw 10vw;
+    display: flex;
+    justify-content: space-between;
+
+    ul li, p, a{
+      font-size: 1.1vw;
+      color: white;
+    }
+
+    ul{
+      list-style: none;
+      display: flex;
+      gap: 4vw;
+
+      li:hover{
+        cursor: pointer;
+      }
+    }
+  }
+}
+
+@media(max-width: 1024px){
+  footer{
+    .top{
+      h1{font-size: 7vw;}
+
+      .info{
+        flex-direction: column;
+        align-items: center;
+        padding: 4vw;
+        gap: 4vw;
+
+        img{
+          width: 30vw;
+          height: 9vw;
+        }
+        
+        .column{
+          *{text-align: center;}
+          h3{font-size: 3vw;}
+          p{font-size: 3vw;}
+        }
+      }
+    }
+
+    .bottom{
+      flex-direction: column;
+      align-items: center;
+      gap: 2vw;
+
+      ul{
+        display: flex;
+        flex-direction: column;
+        gap: 2vw;
+      }
+
+      ul li, p, a{
+        font-size: 2.5vw;
+        color: white;
+        text-align: center;
+      }
+    }
+  }
+}
