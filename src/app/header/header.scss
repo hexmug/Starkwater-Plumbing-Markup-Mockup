@@ -54,6 +54,10 @@ header{
         }
       }
     }
+
+    #burgerMenuBtn{
+      display: none;
+    }
   }
 }
 
@@ -106,7 +110,7 @@ header{
     gap: 5vw;
 
     li{
-      font-size: 7vw;
+      font-size: 6vw;
 
       &:hover{
         cursor: pointer;
@@ -145,6 +149,10 @@ header{
       }
 
       ul{display: none;}
+
+      #burgerMenuBtn{
+        display: inline;
+      }
     }
   }
 }
